@@ -1,0 +1,26 @@
+{
+  "name": "cf_ai_career_coach",
+  "version": "1.0.0",
+  "description": "AI-powered career coaching chatbot built on Cloudflare Workers",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy-frontend": "wrangler pages deploy frontend --project-name=cf-ai-career-coach",
+    "tail": "wrangler tail",
+    "kv-create": "wrangler kv:namespace create CHAT_HISTORY"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "chatbot",
+    "career-coach",
+    "llama"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.80.0"
+  }
+}
