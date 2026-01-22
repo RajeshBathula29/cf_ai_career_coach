@@ -1,4 +1,10 @@
+
 # cf_ai_career_coach
+
+🌐 **Live Demo**: https://35cdef71.cf-ai-career-coach.pages.dev
+
+---
+
 
 An AI-powered career coaching chatbot built on Cloudflare infrastructure that provides personalized career advice, interview preparation, and professional development guidance.
 
